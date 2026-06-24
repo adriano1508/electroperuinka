@@ -1,0 +1,26 @@
+{
+    "adminprueba2@electroperuinka.pe": {
+        "password_hash": "$2y$12$49vFfWiHfIy9S0fZrsXtG.hsXu3Mo.\/oFdpLEX2xS6OqO1WXCMFWS",
+        "nombre": "Admin",
+        "rol": "Administrador"
+    },
+    "pachecoadriano667@gmail.com": {
+        "password_hash": "$2y$12$UY7BpLbLqtwArVVe568q2eWTmFRM6.Jsi0VDEId4hu7tRro3RFNN6",
+        "nombre": "adriano",
+        "rol": "Administrador"
+    },
+    "abapuad@gmail.com": {
+        "password_hash": "$2y$12$8NaeC6Og9GH2IBj2s2onvOKr4DkABjZR4WtgyaaB8CJnS2ZlRGQz2",
+        "nombre": "juan",
+        "rol": "Cliente"
+    },
+    "milady.pm21@gmail.com": {
+        "password_hash": "$2y$12$0vKSZcW8iO1X8XTkddu.C.iTiK1t8cAktYl.SnbXwXRl2aLN3Rh.2",
+        "nombre": "MILADY",
+        "apellidos": "PACHECO MANRIQUE ",
+        "email": "milady.pm21@gmail.com",
+        "telefono": "",
+        "dni": "47825790",
+        "rol": "Cliente"
+    }
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+  <rect width="640" height="420" fill="#eef2f7"/>
+  <rect x="170" y="70" width="300" height="260" rx="24" fill="#0f2a44"/>
+  <rect x="205" y="105" width="230" height="135" rx="14" fill="#ffffff"/>
+  <circle cx="250" cy="285" r="18" fill="#f97316"/>
+  <circle cx="390" cy="285" r="18" fill="#f97316"/>
+  <text x="320" y="376" text-anchor="middle" font-family="Arial" font-size="28" fill="#0f2a44">ElectroPeruInka</text>
+</svg>

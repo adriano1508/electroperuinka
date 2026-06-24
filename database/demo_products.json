@@ -1,0 +1,36 @@
+[
+    {
+        "id": 21,
+        "categoria_id": 1,
+        "nombre": "Producto Demo Subida 1338730868",
+        "marca": "Demo",
+        "modelo": "IMG",
+        "categoria_nombre": "Refrigeradoras",
+        "precio": 100,
+        "stock": 5,
+        "garantia": "12 meses",
+        "descripcion": "Producto creado para validar modo demo",
+        "estado": "Disponible",
+        "imagen_principal": null,
+        "activo": 1,
+        "created_at": "2026-06-20 04:00:27",
+        "vendidos": 0
+    },
+    {
+        "id": 22,
+        "categoria_id": 1,
+        "nombre": "lav",
+        "marca": "gl",
+        "modelo": "12",
+        "categoria_nombre": "Refrigeradoras",
+        "precio": 150,
+        "stock": 5,
+        "garantia": "12 meses",
+        "descripcion": "resistente",
+        "estado": "Disponible",
+        "imagen_principal": "\/assets\/img\/productos\/producto_6a361228a21766.75397657.jpg",
+        "activo": 1,
+        "created_at": "2026-06-20 04:08:08",
+        "vendidos": 0
+    }
+]

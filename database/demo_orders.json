@@ -1,0 +1,173 @@
+[
+    {
+        "id": 1,
+        "usuario_id": 0,
+        "usuario_email": "abapuad@gmail.com",
+        "nombre": "juan",
+        "apellidos": "pacheco",
+        "dni": "75447165",
+        "correo": "abapuad@gmail.com",
+        "telefono": "999000333",
+        "direccion": "Mz H3 Lt7",
+        "distrito": "ventanilla",
+        "provincia": "Callao",
+        "departamento": "callao",
+        "metodo_pago": "Yape",
+        "detalle_pago": "Operacion Yape: 23334",
+        "total": 1899,
+        "estado": "Cancelado",
+        "items": [
+            {
+                "id": 1,
+                "categoria_id": 1,
+                "nombre": "Refrigeradora Samsung No Frost 321L",
+                "marca": "Samsung",
+                "modelo": "No Frost 321L",
+                "categoria_nombre": "Refrigeradoras",
+                "precio": 1899,
+                "stock": 12,
+                "garantia": "12 meses",
+                "descripcion": "Electrodomestico seleccionado para el catalogo inicial de ElectroPeruInka.",
+                "estado": "Disponible",
+                "imagen_principal": "\/assets\/img\/productos\/refrigeradora-samsung.jpg",
+                "activo": 1,
+                "created_at": "2026-06-21 18:51:23",
+                "vendidos": 0,
+                "cantidad": 1,
+                "subtotal": 1899
+            }
+        ],
+        "created_at": "2026-06-21 18:51:23",
+        "updated_at": "2026-06-21 19:07:53",
+        "historial": [
+            {
+                "estado": "Cancelado",
+                "comentario": "Estado actualizado por administrador",
+                "created_at": "2026-06-21 18:52:11"
+            },
+            {
+                "estado": "En Camino",
+                "comentario": "Estado actualizado por administrador",
+                "created_at": "2026-06-21 18:55:20"
+            },
+            {
+                "estado": "En Camino",
+                "comentario": "Estado actualizado por administrador",
+                "created_at": "2026-06-21 19:04:43"
+            },
+            {
+                "estado": "En Camino",
+                "comentario": "Estado actualizado por administrador",
+                "created_at": "2026-06-21 19:04:47"
+            },
+            {
+                "estado": "En Camino",
+                "comentario": "Estado actualizado por administrador",
+                "created_at": "2026-06-21 19:07:47"
+            },
+            {
+                "estado": "Cancelado",
+                "comentario": "Estado actualizado por administrador",
+                "created_at": "2026-06-21 19:07:53"
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "usuario_id": 0,
+        "usuario_email": "abapuad@gmail.com",
+        "nombre": "juan",
+        "apellidos": "pacheco",
+        "dni": "75447165",
+        "correo": "abapuad@gmail.com",
+        "telefono": "999000333",
+        "direccion": "Mz H3 Lt7",
+        "distrito": "ventanilla",
+        "provincia": "Callao",
+        "departamento": "callao",
+        "metodo_pago": "Yape",
+        "detalle_pago": "Operacion Yape: 222233",
+        "total": 459,
+        "estado": "Cancelado",
+        "items": [
+            {
+                "id": 8,
+                "categoria_id": 11,
+                "nombre": "Aspiradora Bosch 1800W",
+                "marca": "Bosch",
+                "modelo": "1800W",
+                "categoria_nombre": "Aspiradoras",
+                "precio": 459,
+                "stock": 11,
+                "garantia": "12 meses",
+                "descripcion": "Electrodomestico seleccionado para el catalogo inicial de ElectroPeruInka.",
+                "estado": "Disponible",
+                "imagen_principal": "\/assets\/img\/productos\/aspiradora-bosch.jpg",
+                "activo": 1,
+                "created_at": "2026-06-21 11:53:52",
+                "vendidos": 0,
+                "cantidad": 1,
+                "subtotal": 459
+            }
+        ],
+        "created_at": "2026-06-21 18:53:52",
+        "updated_at": "2026-06-21 19:07:43",
+        "historial": [
+            {
+                "estado": "Confirmado",
+                "comentario": "Estado actualizado por administrador",
+                "created_at": "2026-06-21 18:55:14"
+            },
+            {
+                "estado": "Confirmado",
+                "comentario": "Estado actualizado por administrador",
+                "created_at": "2026-06-21 19:04:38"
+            },
+            {
+                "estado": "Cancelado",
+                "comentario": "Estado actualizado por administrador",
+                "created_at": "2026-06-21 19:07:43"
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "usuario_id": 0,
+        "usuario_email": "abapuad@gmail.com",
+        "nombre": "juan",
+        "apellidos": "pacheco",
+        "dni": "75447165",
+        "correo": "abapuad@gmail.com",
+        "telefono": "999000333",
+        "direccion": "Mz H3 Lt7",
+        "distrito": "ventanilla",
+        "provincia": "Callao",
+        "departamento": "callao",
+        "metodo_pago": "Yape",
+        "detalle_pago": "Operacion Yape: 23422",
+        "total": 2199,
+        "estado": "Pendiente",
+        "items": [
+            {
+                "id": 2,
+                "categoria_id": 3,
+                "nombre": "Lavadora LG 18kg Smart Inverter",
+                "marca": "LG",
+                "modelo": "Smart Inverter 18kg",
+                "categoria_nombre": "Lavadoras",
+                "precio": 2199,
+                "stock": 9,
+                "garantia": "12 meses",
+                "descripcion": "Electrodomestico seleccionado para el catalogo inicial de ElectroPeruInka.",
+                "estado": "Disponible",
+                "imagen_principal": "\/assets\/img\/productos\/lavadora-lg.jpg",
+                "activo": 1,
+                "created_at": "2026-06-21 18:21:33",
+                "vendidos": 0,
+                "cantidad": 1,
+                "subtotal": 2199
+            }
+        ],
+        "created_at": "2026-06-21 19:21:33"
+    }
+]
